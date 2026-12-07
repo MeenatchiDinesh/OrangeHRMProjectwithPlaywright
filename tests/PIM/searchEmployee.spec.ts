@@ -39,7 +39,7 @@ test("Search employee with empty fields",async({page})=>{
 
 })
 
-test.only("Reset search",async({page})=>{
+test("Reset search",async({page})=>{
 
     await pim.resetSearch()
 
