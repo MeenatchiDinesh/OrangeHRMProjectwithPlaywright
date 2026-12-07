@@ -1,0 +1,24 @@
+
+   
+   [
+        {
+            "userName": "Admin",
+            "password": "admin123",
+            "scenario": "Valid credentials"
+        },
+        {
+            "userName": "Invalid name",
+            "password": "admin123",
+            "scenario": "Invalid username"
+        },
+        {
+            "userName": "Admin",
+            "password": "wrongpassword123",
+            "scenario": "Invalid password"
+        },
+        {
+            "userName": "",
+            "password": "",
+            "scenario": "Empty credentials"
+        }
+    ]
